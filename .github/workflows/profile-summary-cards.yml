@@ -18,5 +18,30 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           THEME: github_dark
+          AUTO_PUSH: false
           TIME_ZONE: America/New_York
           NAME: Rayen Kamta
+      - name: Remove the email line from the profile card
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          root = Path("profile-summary-card-output")
+          for path in root.glob("*/*.svg"):
+              text = path.read_text()
+              text = re.sub(
+                  r'<g class="gpsc-item" style="--gpsc-i: 3;"><g transform="translate\(0,84\)".*?</g></g>',
+                  "",
+                  text,
+                  count=1,
+              )
+              text = re.sub(r"<text[^>]*>[^<]*@[^<]*</text>", "", text)
+              path.write_text(text)
+          PY
+      - name: Commit profile cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output
+          git diff --staged --quiet || git commit -m "Update profile summary cards"
+          git push
