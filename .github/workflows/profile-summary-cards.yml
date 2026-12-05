@@ -17,15 +17,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          THEME: github
-          AUTO_PUSH: false
-          TIME_ZONE: America/New_York
-          NAME: Rayen Kamta
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
           THEME: github_dark
           TIME_ZONE: America/New_York
           NAME: Rayen Kamta

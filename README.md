@@ -39,20 +39,11 @@ Checks I keep on an agent, in the order I use them.
 ## Stats
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg">
-    <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile details" width="100%">
-  </picture>
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="100%">
 </p>
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
-    <img src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Languages by commits" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg">
-    <img src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repositories per language" width="49%">
-  </picture>
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Languages by commits" width="49%">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per language" width="49%">
 </p>
 
 [GeeksDoByte](https://geeksdobyte.com)
