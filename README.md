@@ -39,7 +39,7 @@ Checks I keep on an agent, in the order I use them.
 ## Stats
 
 <p>
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="100%">
+  <img src="./profile-summary-card-output/github_dark/profile.svg" alt="Profile details" width="100%">
 </p>
 <p>
   <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Languages by commits" width="49%">

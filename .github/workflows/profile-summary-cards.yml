@@ -37,6 +37,9 @@ jobs:
               )
               text = re.sub(r"<text[^>]*>[^<]*@[^<]*</text>", "", text)
               path.write_text(text)
+          src = root / "github_dark" / "0-profile-details.svg"
+          if src.exists():
+              (root / "github_dark" / "profile.svg").write_text(src.read_text())
           PY
       - name: Commit profile cards
         run: |
